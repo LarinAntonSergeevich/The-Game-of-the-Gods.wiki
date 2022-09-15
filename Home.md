@@ -9,7 +9,7 @@
 ### **Стек**
 Данные буду хранится на переносном жёстком диске 
 
-Язык написания программы Ren'Py
+Язык написания программы [Ren'Py](https://github.com/LarinAntonSergeevich/Project1/wiki/Ren%E2%80%99Py)
 
 Программа на которой будет создаваться графика Adobe Photoshop CC
 
